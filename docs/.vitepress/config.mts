@@ -7,6 +7,14 @@ export default defineConfig({
   base: base,
   title: "VincentZyuVitePress",
   description: "A VitePress Site",
+  vite: {
+    ssr: {
+      noExternal: [
+        '@nolebase/vitepress-plugin-enhanced-readabilities',
+        '@nolebase/ui',
+      ]
+    }
+  },
   head: [
     ['link', { rel: 'icon', href: `${base}avatar/favicon.ico` }],
     ['script', {}, "(function(){try{var saved=localStorage.getItem('vitepress-font-preference');if(saved!=='system')document.documentElement.dataset.font='lxgw'}catch(_){}})()"]
