@@ -65,10 +65,10 @@ export default {
     app.component('FontToggle', FontToggle)
     app.component('GlowFollower', GlowFollower)
     app.component('GenerateProxyConfig', GenerateProxyConfig)
-    // 阅读增强菜单默认选项：布局切换-双宽度可调、聚光灯-开启、样式-侧边
+    // 阅读增强菜单默认选项：布局切换-原始宽度、聚光灯-开启、样式-侧边
     app.provide<Options>(InjectionKey, {
       layoutSwitch: {
-        defaultMode: LayoutMode.BothWidthAdjustable,
+        defaultMode: LayoutMode.Original,
       },
       spotlight: {
         defaultToggle: true,
