@@ -3,7 +3,7 @@
   "devDependencies": {
     "@nolebase/vitepress-plugin-enhanced-readabilities": "^2.21.1",
     "vitepress": "^2.0.0-alpha.12",
-    "vue": "^3.5.44"
+    "vue": "^3.5.47"
   },
   "scripts": {
     "docs:dev": "vitepress dev docs --port 30821",
@@ -11,7 +11,7 @@
     "docs:preview": "vitepress preview docs --port 30821"
   },
   "dependencies": {
-    "@fontsource-variable/jetbrains-mono": "^5.3.0",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
     "@free-fonts/lxgw-wenkai": "^1.0.1",
     "@vueuse/core": "^14.4.0",
     "@vueuse/motion": "^3.0.3"
