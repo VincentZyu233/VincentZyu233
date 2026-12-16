@@ -7,6 +7,7 @@ export default defineConfig({
   base: base,
   title: "VincentZyuVitePress",
   description: "A VitePress Site",
+  lastUpdated: true,
   vite: {
     ssr: {
       noExternal: [
@@ -49,6 +50,13 @@ export default defineConfig({
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     logo: '/avatar/mahiro-pfp-VincentZyu.jpg',
+    lastUpdated: {
+      text: '最后更新于',
+      formatOptions: {
+        dateStyle: 'short',
+        timeStyle: 'short'
+      }
+    },
     nav: [
       { text: '🏠 Home主页', link: '/' },
       { text: '📝 Notes笔记', link: '/notes/shell-proxy/powershell-clash' },
